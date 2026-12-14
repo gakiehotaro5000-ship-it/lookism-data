@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Daniel Park",
+    "crew": "Crew: Allied",
+    "description": "Daniel Park is the main protagonist of Lookism. He has two bodies with different appearances and becomes involved in conflicts between different crews."
+  },
+  {
+    "id": 2,
+    "name": "Zack Lee",
+    "crew": "Crew: Allied",
+    "description": "Zack Lee is a skilled boxer and one of Daniel's close friends. He is known for his powerful punches, competitive personality, and determination."
+  },
+  {
+    "id": 3,
+    "name": "Jay Hong",
+    "crew": "Crew: Allied",
+    "description": "Jay Hong is a wealthy student and a close friend of Daniel. He is quiet, skilled in martial arts, and shows his care through his actions."
+  },
+  {
+    "id": 4,
+    "name": "Jake Kim",
+    "crew": "Crew: Big Deal",
+    "description": "Jake Kim is the leader of Big Deal. He is known for his loyalty, leadership, and strong sense of responsibility toward his crew."
+  },
+  {
+    "id": 5,
+    "name": "Vasco",
+    "crew": "Crew: Burn Knuckles",
+    "description": "Vasco is the leader of Burn Knuckles. He is a strong fighter who believes in protecting innocent people and standing against bullies."
+  }
+]
