@@ -28,5 +28,47 @@
     "name": "Vasco",
     "crew": "Crew: Burn Knuckles",
     "description": "Vasco is the leader of Burn Knuckles. He is a strong fighter who believes in protecting innocent people and standing against bullies."
+  },
+  {
+    "id": 6,
+    "name": "Mira Kim",
+    "crew": "Crew: None (student)",
+    "description": "Mira Kim is a kind, patient, and observant student in the fashion department. She sees the good in people and is a friend of Daniel. Zack Lee and Johan Seong both cared deeply for her."
+  },
+  {
+    "id": 7,
+    "name": "Crystal Choi",
+    "crew": "Crew: None (student)",
+    "description": "Crystal Choi is a main character who, like Daniel, has two bodies with different appearances. In her original body, she is much like a female version of Daniel."
+  },
+  {
+    "id": 8,
+    "name": "Johan Seong",
+    "crew": "Crew: God Dog",
+    "description": "Johan Seong is the leader of the God Dog crew and a childhood friend of Zack and Mira. He is a strong fighter, but his selfishness is considered a major flaw."
+  },
+  {
+    "id": 9,
+    "name": "Eli Jang",
+    "crew": "Crew: Hostel",
+    "description": "Eli Jang is a secondary character known for his fierce and efficient street-fighting style. He protects the people close to him and is feared by many fighters."
+  },
+  {
+    "id": 10,
+    "name": "Gun Park",
+    "crew": "Crew: Four Major Crews",
+    "description": "Gun Park is a legendary fighter who, with Goo Kim, manages the Four Major Crews. He tests and mentors possible successors such as Jake, Eli, and Johan."
+  },
+  {
+    "id": 11,
+    "name": "Goo Kim",
+    "crew": "Crew: Four Major Crews",
+    "description": "Goo Kim is an antagonist who, together with Gun Park, manages the Four Major Crews. He and Gun were once candidates selected by Charles Choi."
+  },
+  {
+    "id": 12,
+    "name": "Charles Choi",
+    "crew": "Crew: HNH Group",
+    "description": "Charles Choi is the main antagonist and the CEO of HNH Group. He is the father of Crystal Choi and created the two-body system, and he set up the Four Major Crews."
   }
 ]
